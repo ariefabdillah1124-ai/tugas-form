@@ -1,0 +1,143 @@
+/*form*/
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+    background-color: lightblue;
+}
+
+h1{
+    align-items: center;
+}
+
+form{
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 50px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #f6f6f6;
+    box-shadow: 0 10px 20px #333;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+div{
+    display: flex;
+    font-size: large;
+    gap: 8px;
+    box-shadow: 5px #333;
+}
+
+form label{
+    font-size: 1rem;/*1 rem=16px*/
+    color: black;
+}
+
+form input{
+    width: 80%;
+    padding: 14px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.456);
+    border-radius: 14px;
+    border: 1px solid
+}
+
+input:focus{
+    border-color: black;
+    outline: none;
+    box-shadow:  5px 10px rgba(0, 0, 0, 0.456) 
+
+}
+select{
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid black;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.456);
+}
+
+button{
+    margin-top: 25px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.5s ease-in-out;
+}
+
+.verifikasi {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    font-size: 2px;
+    height: 5px auto;
+    margin: -2px;
+}
+
+
+button:hover{
+    background-color: black;
+    padding: 10px;
+}
+
+
+/*Table daftar pembeli*/
+
+ h1{
+    text-align: center;
+    margin-block: 20px;
+}
+
+table{
+    width: 80%;
+    margin: auto;
+    border-collapse: separate;
+    text-align: center;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.456);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+th, td{
+    padding: 10px;
+}
+
+th{
+    background-color: #333;
+    text-transform:uppercase ;
+    color: #f6f6f6;
+}
+
+tr:nth-child(odd){
+    background-color: #f6f6f6;   
+}
+
+tr:hover{
+    background-color: grey;
+    transition: 0.5s;
+}
+
+/* perkara kolor dan erow */
+
+.bla-container {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.bla {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    
+}
